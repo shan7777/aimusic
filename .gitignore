@@ -1,0 +1,12 @@
+node_modules/
+.env
+state.db
+state.db-shm
+state.db-wal
+cache/
+credentials.json
+token.json
+.claude/
+.idea/
+qr.png
+claudio.zip
