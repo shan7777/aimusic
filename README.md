@@ -1,5 +1,7 @@
 # Claudio — 私人 AI 电台
 
+做了一个仿网易云风格的桌面端应用在[claudio-desktop](https://github.com/shan7777/Claudio-desktop)
+
 你的私人 AI 电台 DJ。Claudio 会根据你的音乐口味、作息规律和当前环境（天气、日历），由 AI 自动选歌并生成播报词，再通过 TTS 合成语音，最终在浏览器或 Naim 音箱上播放。
 
 ---
